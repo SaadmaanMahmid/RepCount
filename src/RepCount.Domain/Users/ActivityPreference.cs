@@ -4,8 +4,12 @@ namespace RepCount.Domain.Users
 {
     public class ActivityPreference : Entity
     {
+        private readonly List<string> _preferredActivityTypes = [];
+
         public Guid UserProfileId { get; private set; }
-        public List<string> PreferredActivityTypes { get; private set; } = [];
+
+        public IReadOnlyCollection<string> PreferredActivityTypes =>
+            _preferredActivityTypes.AsReadOnly();
 
         private ActivityPreference()
         {
@@ -29,7 +33,8 @@ namespace RepCount.Domain.Users
                 .Distinct(StringComparer.OrdinalIgnoreCase)
                 .ToList();
 
-            PreferredActivityTypes = types;
+            _preferredActivityTypes.Clear();
+            _preferredActivityTypes.AddRange(types);
         }
     }
 }

@@ -50,8 +50,9 @@ namespace RepCount.Domain.Workouts
                     nameof(measurements), "At least one valid measurement must be selected.");
             }
 
-            if (_exercises.Any(x => x.ExerciseId == exerciseId))
-                throw new InvalidOperationException("Exercise already exists in this workout plan.");
+            if (_exercises.Any(x => x.Sequence == sequence))
+                throw new InvalidOperationException(
+                    "Exercise sequence already exists in this workout plan.");
 
             _exercises.Add(new WorkoutPlanExercise(Id, exerciseId, sequence, measurements));
         }
