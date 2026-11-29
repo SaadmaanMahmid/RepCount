@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/RepCount.API/RepCount.API.csproj" Id="01fce292-cf05-4f4f-8c25-ad6862fad413" />
+  <Project Path="src/RepCount.Application/RepCount.Application.csproj" Id="44194439-f78c-427f-bb21-07f1424d85a2" />
+  <Project Path="src/RepCount.Domain/RepCount.Domain.csproj" Id="5d8867ca-bc4d-4b9c-a9b3-8c4e30e89ab0" />
+  <Project Path="src/RepCount.Infrastructure/RepCount.Infrastructure.csproj" Id="7fcfd2df-5212-4813-9404-5c6db1bb3176" />
+  <Project Path="tests/RepCount.Application.Tests/RepCount.Application.Tests.csproj" Id="98fbb7d9-94a6-47fd-a614-986c3f8498de" />
+  <Project Path="tests/RepCount.Domain.Tests/RepCount.Domain.Tests.csproj" Id="7b53adec-6b03-496d-acf5-b5da721d7f72" />
+</Solution>
